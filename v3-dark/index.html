@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -115,6 +116,46 @@
       function sync() { if (m.matches) { v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
       if (m.addEventListener) m.addEventListener('change', sync);
       sync();
+    })();
+  </script>
+
+  <div class="progress" aria-hidden="true"></div>
+  <script>
+    (function () {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var bar = document.querySelector('.progress');
+      if (bar && !reduce) {
+        var tick = false;
+        var update = function () {
+          var h = document.documentElement;
+          var max = h.scrollHeight - h.clientHeight;
+          bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, h.scrollTop / max) : 0) + ')';
+          tick = false;
+        };
+        window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(update); } }, { passive: true });
+        update();
+      }
+      var sel = '.hero > *, .label, .project, .job, .about-text, .skills > div, .contact-line, .contact .actions';
+      var items = Array.prototype.slice.call(document.querySelectorAll(sel));
+      if (reduce || !('IntersectionObserver' in window)) { return; }
+      var seen = new Map();
+      items.forEach(function (el) {
+        var parent = el.parentElement;
+        var n = (seen.get(parent) || 0);
+        seen.set(parent, n + 1);
+        el.classList.add('reveal');
+        el.style.transitionDelay = Math.min(n * 0.08, 0.5) + 's';
+      });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var el = entry.target;
+          el.classList.add('in');
+          io.unobserve(el);
+          setTimeout(function () { el.style.transitionDelay = '0s'; }, 1400);
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
+      items.forEach(function (el) { io.observe(el); });
     })();
   </script>
 </body>
