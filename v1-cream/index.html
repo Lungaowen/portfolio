@@ -35,6 +35,12 @@
         <a class="btn" href="../cv/Lunga-Owen-Mtsweni-CV.txt" download>Download CV</a>
         <a class="btn" href="https://github.com/Lungaowen" target="_blank" rel="noreferrer">GitHub</a>
       </p>
+
+      <figure class="hero-media">
+        <video autoplay muted loop playsinline preload="metadata" poster="../assets/hero-bg.svg" aria-hidden="true" tabindex="-1">
+          <source src="../assets/gemini_generated_video_0df69df0.webm" type="video/webm">
+        </video>
+      </figure>
     </section>
 
     <section id="work" class="wrap section">
@@ -100,5 +106,16 @@
     </section>
   </main>
   <footer class="wrap site-footer"><span>&copy; 2026 Lunga Owen</span><span>Centurion, South Africa</span></footer>
+
+  <script>
+    (function () {
+      var v = document.querySelector('.hero-media video');
+      if (!v || !window.matchMedia) return;
+      var m = window.matchMedia('(prefers-reduced-motion: reduce)');
+      function sync() { if (m.matches) { v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+      if (m.addEventListener) m.addEventListener('change', sync);
+      sync();
+    })();
+  </script>
 </body>
 </html>
