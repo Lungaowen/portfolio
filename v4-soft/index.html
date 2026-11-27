@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lunga Owen, final-year Computer Science student in Gauteng building multi-service, AI-enabled systems. Looking for AI/ML graduate programmes and internships.">
+  <meta name="theme-color" content="#FBF7F2">
+  <title>Lunga Owen | Student engineer building real systems</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top">Lunga Owen</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero wrap">
+      <img class="avatar" src="../assets/profile.svg" alt="Lunga Owen" width="88" height="88">
+      <p class="status"><span class="dot"></span>Final-year student &middot; Looking for AI/ML opportunities</p>
+      <h1>Hi, I&rsquo;m <em>Lunga.</em> I build real systems.</h1>
+      <p class="lead">I&rsquo;m finishing a Computer Science Diploma at Tshwane University of Technology in Gauteng. I design and build multi-service products in Java, Python and TypeScript, and I&rsquo;m working my way toward AI/ML engineering.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="#work">See my work</a>
+        <a class="btn" href="../cv/Lunga-Owen-Mtsweni-CV.txt" download>Download CV</a>
+        <a class="btn" href="https://github.com/Lungaowen" target="_blank" rel="noreferrer">GitHub</a>
+      </p>
+
+      <figure class="hero-media">
+        <video autoplay muted loop playsinline preload="metadata" poster="../assets/hero-bg.svg" aria-hidden="true" tabindex="-1">
+          <source src="../assets/gemini_generated_video_0df69df0.webm" type="video/webm">
+        </video>
+      </figure>
+    </section>
+
+    <section id="work" class="wrap section">
+      <h2 class="label">Selected work</h2>
+      <article class="project">
+        <div class="project-head"><h3>MarketLane</h3><span class="pill">In progress</span></div>
+        <p>A marketplace for local and informal businesses such as vendors, barbers, salons and restaurants. Each business gets its own storefront and can sell products or take bookings. I&rsquo;m designing the backend as separate services, each with its own database, talking over RabbitMQ.</p>
+        <p class="meta">Node.js &middot; Python &middot; Java &middot; .NET &middot; PostgreSQL &middot; RabbitMQ &middot; React &middot; TypeScript</p>
+        <a class="link" href="https://github.com/Lungaowen/marketlane-mini-backend" target="_blank" rel="noreferrer">Explore the architecture &rarr;</a>
+      </article>
+      <article class="project">
+        <div class="project-head"><h3>ALIS</h3><span class="pill">Final-year project</span></div>
+        <p>AI Legal Intelligence System. It checks South African contracts (employment agreements, NDAs, leases) against the BCEA, LRA, CPA and POPIA. I&rsquo;m the sole architect and now lead the AI-integration phase with a team of 6+.</p>
+        <p class="meta">Spring Boot &middot; FastAPI &middot; Celery &middot; React &middot; Cloudflare Workers &middot; Groq Llama 3.3 70B &middot; Supabase</p>
+        <a class="link" href="https://github.com/Lungaowen/ALIS_BACKEND" target="_blank" rel="noreferrer">View repository &rarr;</a>
+      </article>
+    </section>
+
+    <section id="experience" class="wrap section">
+      <h2 class="label">Experience</h2>
+      <article class="job">
+        <div class="job-head"><h3>Solutions Architect / Developer, ALIS</h3><span class="when">Final-year project</span></div>
+        <ul>
+          <li>Designed the multi-service system: a Spring Boot orchestrator on AWS EC2 (auth, JWT, RBAC), a FastAPI/Celery/Redis document pipeline in Docker on Azure, a React frontend, and Cloudflare Workers for edge APIs and a RAG chatbot.</li>
+          <li>Built a seven-stage NLP pipeline: PDF extraction, NER, clause segmentation, Llama 3.3 70B compliance reasoning, then a PDF report.</li>
+          <li>Added Postgres full-text search on Supabase and a secure password-reset flow using Edge Functions.</li>
+          <li>Tracked down production issues including PgBouncer prepared-statement conflicts and Docker/Nginx misconfigurations.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <div class="job-head"><h3>WIL placement, ICEP (TUT)</h3><span class="when">Jul &ndash; Dec 2026</span></div>
+        <ul>
+          <li>Gathered requirements and architected a fingerprint attendance system as microservices, and built the ASP.NET Core API that stores clock-in/out events.</li>
+          <li>Scoped an NFC/RFID wallet service for the Tshwane prepaid transit bus card, including the fare-deduction data model and Paystack top-ups.</li>
+          <li>Built a JavaScript dashboard showing live attendance records and daily summaries.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="about" class="wrap section">
+      <h2 class="label">About</h2>
+      <p class="about-text">I&rsquo;ll graduate in April 2027 (Diploma in Computer Science, NQF 6) with a 74%+ average. My strengths are systems design, microservices and auth/security, and I like asking <em>why</em> a system should exist before deciding <em>how</em> to build it. I&rsquo;m looking for a graduate programme or internship where I can grow into AI/ML engineering.</p>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Java, Python, TypeScript / JavaScript, C#, SQL</dd></div>
+        <div><dt>Backend</dt><dd>Spring Boot, FastAPI, Celery, ASP.NET Core, REST, microservices</dd></div>
+        <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS, TanStack Query, Zustand</dd></div>
+        <div><dt>Data &amp; AI</dt><dd>PostgreSQL, Supabase, Redis, RabbitMQ, NLP pipelines, LLM integration (Groq / Llama), RAG</dd></div>
+        <div><dt>Infrastructure</dt><dd>AWS EC2, Azure VM, Cloudflare, Docker, Nginx, GitHub Actions</dd></div>
+        <div><dt>Security</dt><dd>JWT, RBAC, WebAuthn / FIDO2, BCrypt, OAuth</dd></div>
+        <div><dt>Credentials</dt><dd>Huawei ICT Academy: Overview of AI. Next: HCIA-AI V4.0, AWS AI Practitioner</dd></div>
+        <div><dt>Practice</dt><dd><a class="link" href="https://leetcode.com/Joni-dev16" target="_blank" rel="noreferrer">LeetCode: Joni-dev16</a></dd></div>
+      </dl>
+    </section>
+
+    <section id="contact" class="wrap section contact">
+      <h2 class="label">Contact</h2>
+      <p class="contact-line">Hiring for a graduate programme or internship? Let&rsquo;s talk.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="mailto:lungaowen14@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Lungaowen" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn" href="https://leetcode.com/Joni-dev16" target="_blank" rel="noreferrer">LeetCode</a>
+      </p>
+    </section>
+  </main>
+  <footer class="wrap site-footer"><span>&copy; 2026 Lunga Owen</span><span>Centurion, South Africa</span></footer>
+
+  <script>
+    (function () {
+      var v = document.querySelector('.hero-media video');
+      if (!v || !window.matchMedia) return;
+      var m = window.matchMedia('(prefers-reduced-motion: reduce)');
+      function sync() { if (m.matches) { v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+      if (m.addEventListener) m.addEventListener('change', sync);
+      sync();
+    })();
+  </script>
+</body>
+</html>
