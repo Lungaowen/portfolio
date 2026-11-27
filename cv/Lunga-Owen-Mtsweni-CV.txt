@@ -1,0 +1,38 @@
+LUNGA OWEN MTSWENI
+AI/ML-focused software engineer & solutions architect
+Final-year Computer Science Diploma student
+Centurion, Gauteng, South Africa | lungaowen14@gmail.com | github.com/Lungaowen | leetcode.com/Joni-dev16
+
+SUMMARY
+Final-year Computer Science Diploma student (NQF 6) at Tshwane University of Technology, graduating April 2027, with hands-on experience architecting multi-service systems. Sole architect of ALIS, a legal-tech compliance platform. Strong in microservices, event-driven design and auth/security, with a career goal in AI/ML engineering. Seeking a graduate programme or internship.
+
+EXPERIENCE
+Solutions Architect / Developer - ALIS (AI Legal Intelligence System)
+Final-year project | Sole architect
+- Architected a platform that checks South African contracts against BCEA, LRA, CPA and POPIA.
+- Designed a multi-service system: Spring Boot orchestrator (AWS EC2), FastAPI/Celery/Redis pipeline (Docker, Azure VM), React/TypeScript frontend, Cloudflare Workers for edge APIs and a RAG chatbot.
+- Built a seven-stage NLP pipeline: PDF extraction, NER, clause segmentation, Groq Llama 3.3 70B reasoning, PDF report.
+- Implemented Postgres full-text search (tsvector + GIN) and a secure password-reset flow on Supabase.
+- Leading Phase 3 (AI integration) with a 6+ member team.
+
+WIL Placement - ICEP, Tshwane University of Technology
+July - December 2026
+- Architected a fingerprint attendance system as microservices; built the ASP.NET Core API for clock-in/out events.
+- Scoped an NFC/RFID wallet microservice for the Tshwane prepaid transit bus card, with Paystack top-ups.
+- Built a JavaScript dashboard for live attendance records and daily summaries.
+
+SELECTED PROJECTS
+MarketLane - Marketplace for local and informal businesses, combining bookings with e-commerce. Microservices backend (per-service Postgres, RabbitMQ, Docker Compose, Nginx), React/TypeScript frontend.
+ALIS - see above. github.com/Lungaowen/ALIS_BACKEND
+
+SKILLS
+Languages: Java, Python, TypeScript/JavaScript, C#, SQL
+Backend: Spring Boot, FastAPI, Celery, ASP.NET Core, REST, microservices
+Frontend: React, Next.js, TypeScript, Tailwind CSS, TanStack Query, Zustand
+Data & AI: PostgreSQL, Supabase, Redis, RabbitMQ, NLP pipelines, LLM integration (Groq/Llama), RAG
+Infrastructure: AWS EC2, Azure VM, Cloudflare, Docker, Nginx, GitHub Actions
+Security: JWT, RBAC, WebAuthn/FIDO2, BCrypt, OAuth
+
+EDUCATION & CERTIFICATIONS
+Diploma in Computer Science (NQF 6) - Tshwane University of Technology, Soshanguve South Campus - expected April 2027
+Huawei ICT Academy - Overview of AI
